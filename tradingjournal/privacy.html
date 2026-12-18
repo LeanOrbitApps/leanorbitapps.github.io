@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PnL Trading Journal: Vault — Privacy Policy</title>
-    <meta name="description" content="Privacy Policy for PnL Trading Journal: Vault. No data collection, no tracking, no accounts. Your trades stay on your device; purchases are handled by Apple.">
+    <title>PnL Calendar: Vault — Privacy Policy</title>
+    <meta name="description" content="How PnL Calendar: Vault stores trading records and settings on your device, processes screenshots, and handles purchases, exports and support requests.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -39,6 +39,7 @@
         }
 
         body {
+            overflow-wrap: anywhere;
             font-family: 'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             background: var(--bg);
             color: var(--text);
@@ -103,6 +104,7 @@
         }
 
         .header-nav {
+            flex-wrap: wrap;
             display: flex;
             gap: 20px;
         }
@@ -387,14 +389,14 @@
 <link rel="canonical" href="https://www.leanorbit.app/tradingjournal/privacy.html">
 </head>
 <body>
-<nav aria-label="App links" style="padding:16px;text-align:center"><a href="/tradingjournal/">PnL Trading Journal: Vault</a> · <a href="/products.html">All Lean Orbit apps</a></nav>
+<nav aria-label="App links" style="padding:16px;text-align:center"><a href="/tradingjournal/">PnL Calendar: Vault</a> · <a href="/products.html">All Lean Orbit apps</a></nav>
 
     <!-- Header -->
     <header>
         <div class="container header-inner">
             <a href="#" class="logo">
                 <div class="logo-icon">V</div>
-                <div class="logo-text">Vault <span>PnL Trading Journal</span></div>
+                <div class="logo-text">Vault <span>PnL Calendar</span></div>
             </a>
             <nav class="header-nav">
                 <a href="./support.html">Support</a>
@@ -407,8 +409,8 @@
     <div class="container">
         <div class="hero">
             <h1>Privacy <span class="accent">Policy</span></h1>
-            <p>PnL Trading Journal: Vault ("Vault") was built with a simple privacy principle: your trading data belongs to you and stays on your device.</p>
-            <div class="effective-date">Effective: September 25, 2026</div>
+            <p>This policy covers PnL Calendar: Vault (version 2.1) and PnL Trading Journal: Vault (version 2.0), both published by Lean Orbit LLC.</p>
+            <div class="effective-date">Effective December 17, 2026</div>
         </div>
     </div>
 
@@ -419,11 +421,11 @@
             <div class="tldr-grid">
                 <div class="tldr-item">
                     <span class="tldr-check">✓</span>
-                    <p>We collect no data about you</p>
+                    <p>Your journal stays on your device</p>
                 </div>
                 <div class="tldr-item">
                     <span class="tldr-check">✓</span>
-                    <p>No analytics or tracking</p>
+                    <p>No tracking or remote analytics</p>
                 </div>
                 <div class="tldr-item">
                     <span class="tldr-check">✓</span>
@@ -431,7 +433,7 @@
                 </div>
                 <div class="tldr-item">
                     <span class="tldr-check">✓</span>
-                    <p>No accounts or sign-ups</p>
+                    <p>No Vault account required</p>
                 </div>
                 <div class="tldr-item">
                     <span class="tldr-check">✓</span>
@@ -439,7 +441,7 @@
                 </div>
                 <div class="tldr-item">
                     <span class="tldr-check">✓</span>
-                    <p>All processing on-device</p>
+                    <p>On-device screenshot scanning</p>
                 </div>
                 <div class="tldr-item">
                     <span class="tldr-check">✓</span>
@@ -447,7 +449,7 @@
                 </div>
                 <div class="tldr-item">
                     <span class="tldr-check">✓</span>
-                    <p>Delete the app = data gone</p>
+                    <p>You choose what to export</p>
                 </div>
             </div>
         </div>
@@ -460,27 +462,29 @@
         <div class="policy-section">
             <div class="policy-num">Section 1</div>
             <h2>Data Collection</h2>
-            <p><strong>Vault does not collect, transmit, or share any personal data with us or anyone else.</strong> Your journal works entirely offline. Lean Orbit operates no servers, APIs, cloud storage, or analytics services for Vault.</p>
-            <p>The only time Vault connects to the internet is to talk to Apple's App Store for in-app purchases (see Section 5). That connection goes to Apple, not to us, and never includes your trade data.</p>
-            <p>Specifically, Vault does not collect your name, email address, location, device identifiers, IP address, usage analytics, crash reports, or any other personal or behavioral data.</p>
-            <p>The app contains no third-party SDKs, advertising frameworks, or analytics tools of any kind.</p>
+            <p><strong>Vault does not send your journal to Lean Orbit.</strong> You can record and review results offline. We do not operate a journal sync service or require a Vault account.</p>
+            <p>Vault uses Apple’s App Store services to check prices, offers and purchase access. These requests do not include your trading records. See Section 5 for details.</p>
+            <p>Vault does not send us usage events, device identifiers or location data. It contains no third-party analytics or advertising SDKs.</p>
+            <p>If you email <a href="mailto:support@leanorbit.app" style="color:var(--green)">support@leanorbit.app</a>, Lean Orbit receives your email address, message and any attachments you choose to send. We use them to respond to your request. Please remove account numbers, balances and other private details from screenshots before sending them.</p>
         </div>
 
         <!-- 2. On-Device Data Storage -->
         <div class="policy-section">
             <div class="policy-num">Section 2</div>
             <h2>On-Device Data Storage</h2>
-            <p>All trade data you enter into Vault — including ticker symbols, prices, quantities, dates, notes, and tags — is stored locally on your device using Apple's SwiftData framework. This data is never transmitted off your device.</p>
+            <p>Vault uses Apple’s SwiftData framework to store your journal on your iPhone or iPad. Depending on your settings, your device backup may include this data. Vault does not sync journal entries between devices.</p>
 
             <div class="detail-box">
                 <h3>What is stored on your device</h3>
-                <p>Trade records (ticker, direction, entry/exit prices, quantity, date, notes, tags), your tag selections, and the date each trade was created. This data persists between app sessions and is included in your standard iOS device backup.</p>
-                <p>Vault also keeps a few small settings on your device: how many trades you have logged (used for the 2 free trades), and whether your purchase or original paid download has been confirmed, so the app works offline. None of this leaves your device.</p>
+                <p>Individual trades include the ticker, direction, prices, quantity, date, optional time, notes, tags and creation date. Version 2.1 also stores daily profit or loss amounts, dates, notes and whether to use the daily amount or the sum of trades. Switching between the two keeps both records.</p>
+                <p>Vault stores settings and access information locally, including your monthly goal, whether you finished onboarding, and whether you bought the original paid app. To manage free access, version 2.1 remembers which trading dates you have used, even after an entry is deleted. Version 2.0 counted trades instead.</p>
+                <p>Version 2.1 keeps local counts of actions such as opening and finishing the walkthrough, saving a result, reaching a trading-day milestone, viewing plans and starting or completing a purchase. These counters contain no amounts, tickers, notes, images or user identifiers. Vault does not upload them.</p>
             </div>
 
             <div class="detail-box">
                 <h3>How to delete your data</h3>
-                <p>You can delete individual trades from within the app by opening a trade's detail view and tapping "Delete Trade." To delete all data, uninstall the app from your device. When the app is removed, all locally stored trade data is permanently deleted by iOS. Purchases belong to your Apple Account, not the app, so you can restore them after reinstalling.</p>
+                <p>Open a trade and tap <strong>Delete Trade</strong> to remove it. For a daily total, select the day, tap <strong>Edit daily total</strong> and choose <strong>Delete daily total</strong>. Removing the total also removes its note. Any remaining trades for that day count toward the calendar again.</p>
+                <p>Deleting Vault removes its local journal and settings. It does not erase copies in backups, exported files, messages or purchase records held by Apple. Manage those copies separately. Deleting the app does not cancel a subscription.</p>
             </div>
         </div>
 
@@ -488,7 +492,7 @@
         <div class="policy-section">
             <div class="policy-num">Section 3</div>
             <h2>Camera &amp; Photo Library Access</h2>
-            <p>Vault requests access to your camera and photo library solely for the screenshot scanning feature. These permissions are optional — the app functions fully without them if you prefer to enter trades manually.</p>
+            <p>Vault requests camera permission if you choose to take a photo of a trade confirmation. You can also select an image with the system photo picker. Both options are voluntary. You can enter trades and daily results manually.</p>
 
             <table class="perm-table">
                 <thead>
@@ -509,61 +513,61 @@
                 </tbody>
             </table>
 
-            <p>Images used for scanning are processed entirely on-device using Apple's Vision framework. They are held in memory only during the scan operation and are not stored, cached, or uploaded.</p>
+            <p>Vault processes images on your device. It does not upload them or save them in your journal. Selecting a photo leaves the original in your library.</p>
         </div>
 
         <!-- 4. OCR Processing -->
         <div class="policy-section">
             <div class="policy-num">Section 4</div>
             <h2>OCR &amp; Image Processing</h2>
-            <p>The screenshot scanning feature uses Apple's on-device Vision framework (<strong>VNRecognizeTextRequest</strong>) to extract text from images. This processing runs entirely on your device's neural engine and CPU. No images or extracted text are sent to any server, API, or cloud service — including Apple's servers.</p>
-            <p>The extracted text is parsed locally to identify trade details (ticker, direction, price, quantity), presented to you for review, and discarded from memory once you save or dismiss the scan.</p>
+            <p>Vault uses Apple’s Vision framework to read text from a screenshot or photo on your device. Vault does not send images or extracted text to a remote recognition service.</p>
+            <p>Vault identifies the ticker, order side, fill price and quantity for you to review. If you save a trade, the confirmed details become part of the trade record. Vault does not keep a copy of the full scan text in your journal.</p>
         </div>
 
         <!-- 5. In-App Purchases -->
         <div class="policy-section">
             <div class="policy-num">Section 5</div>
             <h2>In-App Purchases</h2>
-            <p>Vault is free to download. Your first 2 trades are free; after that you can choose a weekly or monthly subscription or a one-time lifetime purchase. <strong>All payments are processed by Apple</strong> through the App Store. We never see or receive your name, Apple Account, email address, or payment details.</p>
-            <p>To know which features to unlock, Vault uses Apple's StoreKit framework on your device to:</p>
+            <p>Vault 2.1 includes seven free trading dates. The plans screen offers a weekly subscription, with a three-day free trial for eligible subscribers when available, and a one-time lifetime purchase. Vault continues to recognize active monthly subscriptions from earlier versions. <strong>Apple processes all payments.</strong> Vault does not ask for your Apple Account password or payment card details.</p>
+            <p>Vault uses Apple’s StoreKit framework to display available plans and verify access.</p>
             <div class="detail-box">
                 <h3>What the app checks with Apple</h3>
-                <p><strong>Product prices</strong>: the plans and prices shown on the paywall, in your local currency.</p>
-                <p><strong>Your purchases</strong>: whether you have an active subscription or the lifetime unlock, including when you tap "Restore Purchases."</p>
-                <p><strong>Your original download</strong>: if you bought Vault when it was a paid app, Apple's record of that original download lets the app give you full access at no extra cost.</p>
+                <p><strong>Prices and trials.</strong> Vault requests the local price and checks eligibility before displaying a trial offer.</p>
+                <p><strong>Purchase access.</strong> Vault checks for an active subscription or lifetime purchase, including when you select <strong>Restore Purchases</strong>.</p>
+                <p><strong>Original download.</strong> Vault checks whether you bought the app before version 2.0 so you can keep full access at no extra cost.</p>
             </div>
-            <p>These checks happen between your device and Apple under <a href="https://www.apple.com/legal/privacy/" style="color:var(--green)">Apple's Privacy Policy</a>. The results are stored only on your device. You can manage or cancel subscriptions at any time in Settings &gt; Apple Account &gt; Subscriptions.</p>
+            <p>Apple handles these transactions under <a href="https://www.apple.com/legal/privacy/" style="color:var(--green)">Apple’s Privacy Policy</a>. You can manage or cancel a subscription in Settings &gt; [your name] &gt; Subscriptions. Restoring purchases restores access only. It does not recover a journal from another device.</p>
         </div>
 
         <!-- 6. CSV Export -->
         <div class="policy-section">
             <div class="policy-num">Section 6</div>
             <h2>CSV Export</h2>
-            <p>When you export your trades, Vault generates a CSV file stored temporarily on your device. This file is shared through the standard iOS share sheet, which you control. Vault does not automatically send this file anywhere — you choose the destination (AirDrop, email, Files, etc.).</p>
-            <p>The temporary CSV file is created in your device's temporary directory and is cleaned up by iOS automatically.</p>
+            <p>When you request an export, Vault creates a temporary CSV file on your device. The calendar export contains dates, net amounts in US dollars and the source of each result. A detailed trade export also includes trade information, tags and notes.</p>
+            <p>Choose where to send or save the file using the system share sheet. The receiving service or person can read the exported data. Copies you share or save are separate from Vault and remain available until you or the recipient delete them.</p>
         </div>
 
         <!-- 7. Third-Party Services -->
         <div class="policy-section">
             <div class="policy-num">Section 7</div>
             <h2>Third-Party Services</h2>
-            <p><strong>Vault uses no third-party services.</strong> There are no analytics SDKs (no Firebase, no Mixpanel, no Amplitude), no crash reporting tools (no Crashlytics, no Sentry), no advertising networks, and no social login frameworks.</p>
-            <p>The only frameworks used are Apple's first-party frameworks: SwiftUI, SwiftData, Vision, PhotosUI, AVFoundation, UIKit, and StoreKit (for in-app purchases). These are built into iOS and operate under Apple's own privacy policies.</p>
+            <p>Vault uses Apple frameworks for on-device storage, photo selection, scanning and purchases. The app does not include third-party advertising, analytics, social login or crash reporting tools.</p>
+            <p>Opening a web link or sending an email takes you outside the journal. The website or email service you use handles those interactions under its own privacy policy.</p>
         </div>
 
         <!-- 8. Children's Privacy -->
         <div class="policy-section">
             <div class="policy-num">Section 8</div>
             <h2>Children's Privacy</h2>
-            <p>Vault is not directed at children under the age of 13. The app is a trading journal intended for use by adults who actively trade stocks and ETFs. Since Vault does not collect any data from any user, it does not knowingly collect data from children.</p>
+            <p>Vault is intended for adults who track trading activity. It is not directed at children under 13. Lean Orbit does not knowingly collect personal information from children.</p>
         </div>
 
         <!-- 9. Changes to This Policy -->
         <div class="policy-section">
             <div class="policy-num">Section 9</div>
             <h2>Changes to This Policy</h2>
-            <p>If we make changes to this Privacy Policy, the updated version will be posted on this page with a revised effective date. Since Vault does not collect email addresses or any contact information, we cannot notify you directly — we encourage you to review this page periodically.</p>
-            <p>Our core commitment will not change: Vault is and will remain an offline-first app that does not collect, transmit, or monetize your data. Vault earns money from optional purchases, never from your data.</p>
+            <p>We will post changes on this page and revise the effective date. If you have a privacy question, email <a href="mailto:support@leanorbit.app" style="color:var(--green)">support@leanorbit.app</a>.</p>
+            <p>Lean Orbit earns revenue from optional purchases. We do not sell your journal or use it for advertising.</p>
         </div>
     </div>
 
