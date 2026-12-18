@@ -7,9 +7,9 @@
 - [Shadow Work Journal - Ember](https://www.leanorbit.app/shadowwork/): Ember is an iPhone shadow work journal for daily self-reflection, with guided prompts and the choice to keep or burn an entry.
   - Features: Daily shadow work prompts; Private archive of kept entries; Deliberate burn mode; Optional daily reminder.
   - [App Store](https://apps.apple.com/us/app/id6762090343) · Free to start, with in-app purchases for additional access. See current purchase options in the app.
-- [PnL Trading Journal: Vault](https://www.leanorbit.app/tradingjournal/): Vault is an iPhone trading journal that scans trade confirmations, logs trading emotions, and displays profit and loss on a calendar.
-  - Features: On-device OCR for trade confirmations; Ticker, direction, price, and quantity capture; Emotion tags for trade entries; Calendar view of profit and loss.
-  - [App Store](https://apps.apple.com/us/app/id6761550736) · Paid download. Check your regional App Store for the current price.
+- [PnL Calendar: Vault](https://www.leanorbit.app/tradingjournal/): Track daily profit and loss on iPhone and iPad. Vault 2.1 lets you log one total per day or review individual trades on your calendar.
+  - Features: Daily P&L calendar, monthly goals, trade notes and tags, on-device scanning of completed orders, weekday comparisons and CSV export.
+  - [App Store](https://apps.apple.com/us/app/id6761550736) · Free download with in-app purchases. Version 2.1 includes seven free trading dates.
 - [DBT Diary Card: Skills Tracker](https://www.leanorbit.app/dbtdailydiary/): DBT Diary Card: Skills Tracker is an iPhone and iPad diary card app for recording emotions, urges, behaviors, and DBT skills and exporting PDF reports.
   - Features: Daily emotion and urge ratings; DBT skills and behavior tracking; PDF reports for sessions; On-device diary entries.
   - [Free online DBT diary card](https://dbtdiarycard.online/): A free, no-sign-up weekly DBT diary card that runs in the browser, stores entries only in the browser, and prints or saves as a PDF (filled or blank).

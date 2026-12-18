@@ -16,15 +16,16 @@
       "pricingSource": "Owner confirmed free to start with in-app purchases on September 21, 2026."
     },
     {
-      "name": "PnL Trading Journal: Vault",
-      "inventoryName": "PnL Trading Journal: Vault",
+      "name": "PnL Calendar: Vault",
+      "inventoryName": "PnL Calendar: Vault",
       "appStore": "https://apps.apple.com/us/app/id6761550736",
       "landingPage": "https://www.leanorbit.app/tradingjournal/",
       "minimumIOS": "18.6",
-      "downloadPriceUSD": 3.99,
+      "downloadPriceUSD": 0,
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/5f/03/415f0347-758f-d231-910c-e7d01f692ec5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "iconFile": "assets/icons/vault.png",
-      "iconChecked": "2026-09-21"
+      "iconChecked": "2026-09-21",
+      "pricingSource": "Vault is free to download. Version 2.1 includes seven free trading dates and a $24.99 lifetime option. From December 21, 2026, the US weekly plan is $3.99 for new subscribers with a three-day free trial for eligible subscribers."
     },
     {
       "name": "DBT Diary Card: Skills Tracker",
